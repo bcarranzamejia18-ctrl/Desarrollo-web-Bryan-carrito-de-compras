@@ -1,0 +1,149 @@
+/* Body and General */
+body {
+  max-width: 1300px;
+}
+
+/* Logo Section - Morado oscuro */
+.logo-section {
+  height: 700px;
+  background-color: #2d1b4e !important;
+}
+
+.logo-section h1 {
+  color: #00bcd4;
+}
+
+/* About Section - Turqueza */
+.about-section {
+  height: 700px;
+  background-color: #00897b !important;
+}
+
+.about-section h1 {
+  color: #ffffff;
+}
+
+.about-section p {
+  color: #ffffff;
+}
+
+/* Work Section - Morado claro */
+.work-section {
+  min-height: 800px;
+  background-color: #ede7f6 !important;
+}
+
+.work-section h2,
+.work-section p {
+  color: #4a148c;
+}
+
+/* Resume Section - Morado intenso */
+.resume-section {
+  min-height: 800px;
+  background-color: #512da8 !important;
+}
+
+.resume-section h2,
+.resume-section p,
+.resume-section td,
+.resume-section th {
+  color: #ffffff;
+}
+
+.resume-section table {
+  background-color: #512da8;
+}
+
+.resume-section tr.w3-white {
+  background-color: #7e57c2 !important;
+  color: #ffffff;
+}
+
+/* Contact Left - Morado muy oscuro */
+.contact-left {
+  height: 700px;
+  background-color: #1a0033 !important;
+}
+
+.contact-left h1,
+.contact-left p {
+  color: #00bcd4;
+}
+
+/* Contact Right - Turqueza oscuro */
+.contact-right {
+  height: 700px;
+  background-color: #00695c !important;
+}
+
+.contact-right h1,
+.contact-right p {
+  color: #ffffff;
+}
+
+/* Form */
+.form-white {
+  background-color: #ffffff;
+}
+
+.form-white input {
+  width: 100% !important;
+  border: 1px solid #00897b !important;
+}
+
+.form-white input:focus {
+  border-color: #512da8 !important;
+}
+
+.form-white button {
+  background-color: #512da8 !important;
+  color: #ffffff;
+}
+
+.form-white button:hover {
+  background-color: #7e57c2 !important;
+}
+
+/* Navigation Buttons */
+.nav-button {
+  padding: 16px;
+  background-color: #2d1b4e !important;
+  color: #00bcd4 !important;
+  transition: all 0.3s ease;
+}
+
+.nav-button:hover {
+  transition: all 0.3s ease;
+  background-color: #512da8 !important;
+  color: #ffffff !important;
+}
+
+/* Images */
+.image-full-width {
+  width: 100%;
+}
+
+.avatar-profile {
+  width: 50%;
+}
+
+/* Table Styles */
+table {
+  width: 100%;
+}
+
+table th {
+  background-color: #4a148c;
+  color: #ffffff;
+}
+
+/* Footer */
+footer {
+  background-color: #1a0033 !important;
+}
+
+footer p,
+footer a {
+  color: #00bcd4;
+}

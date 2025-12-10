@@ -1,0 +1,180 @@
+/* Body and General */
+body {
+  max-width: 1300px;
+}
+
+/* Logo Section - Morado oscuro */
+.w3-black {
+  background-color: #2d1b4e !important;
+}
+
+.w3-black h1 {
+  color: #00bcd4;
+}
+
+/* About Section - Turqueza */
+.w3-blue-grey {
+  background-color: #00897b !important;
+}
+
+.w3-blue-grey h1,
+.w3-blue-grey p {
+  color: #ffffff;
+}
+
+/* Work Section - Morado claro */
+.w3-light-grey {
+  background-color: #ede7f6 !important;
+}
+
+.w3-light-grey h2,
+.w3-light-grey p {
+  color: #4a148c;
+}
+
+/* Resume Section - Morado intenso */
+.w3-indigo {
+  background-color: #512da8 !important;
+}
+
+.w3-indigo h2,
+.w3-indigo p {
+  color: #ffffff;
+}
+
+.w3-indigo table {
+  background-color: #512da8;
+}
+
+.w3-indigo th {
+  background-color: #4a148c;
+  color: #ffffff;
+}
+
+.w3-indigo tr {
+  color: #ffffff;
+}
+
+.w3-indigo tr.w3-white {
+  background-color: #7e57c2 !important;
+  color: #ffffff;
+}
+
+/* Contact Left - Morado muy oscuro */
+.w3-dark-grey {
+  background-color: #1a0033 !important;
+}
+
+.w3-dark-grey h1,
+.w3-dark-grey p {
+  color: #00bcd4;
+}
+
+/* Contact Right - Turqueza oscuro */
+.w3-teal {
+  background-color: #00695c !important;
+}
+
+.w3-teal h1,
+.w3-teal p {
+  color: #ffffff;
+}
+
+/* Form */
+.w3-white {
+  background-color: #ffffff;
+}
+
+.w3-white input {
+  border: 2px solid #00897b !important;
+  color: #333;
+}
+
+.w3-white input:focus {
+  border-color: #512da8 !important;
+  box-shadow: 0 0 5px rgba(81, 45, 168, 0.3);
+}
+
+.w3-white label {
+  color: #2d1b4e;
+  font-weight: 600;
+}
+
+/* Navigation Buttons */
+.w3-button {
+  background-color: #2d1b4e !important;
+  color: #00bcd4 !important;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.w3-button:hover {
+  background-color: #512da8 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.w3-button.w3-teal {
+  background-color: #512da8 !important;
+}
+
+.w3-button.w3-teal:hover {
+  background-color: #7e57c2 !important;
+}
+
+/* Images */
+img {
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.02);
+}
+
+/* Table Styles */
+table {
+  width: 100%;
+}
+
+table th {
+  background-color: #4a148c;
+  color: #ffffff;
+  padding: 12px;
+}
+
+table td {
+  padding: 12px;
+}
+
+/* Footer */
+footer {
+  background-color: #1a0033 !important;
+}
+
+footer p,
+footer a {
+  color: #00bcd4;
+}
+
+footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Hover Effects */
+.w3-hover-blue-grey:hover {
+  background-color: #512da8 !important;
+}
+
+.w3-hover-teal:hover {
+  background-color: #00695c !important;
+}
+
+.w3-hover-dark-grey:hover {
+  background-color: #1a0033 !important;
+}
+
+.w3-hover-brown:hover {
+  background-color: #4a148c !important;
+}
